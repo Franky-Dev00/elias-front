@@ -1,0 +1,320 @@
+.dashboard {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+}
+
+.dashboard-loading,
+.dashboard-error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 18px;
+}
+
+.dashboard-error {
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Header */
+.dashboard-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logout-btn {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Main Content */
+.dashboard-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.stat-icon {
+  font-size: 40px;
+}
+
+.stat-info h3 {
+  margin: 0 0 5px 0;
+  color: #333;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.stat-number {
+  font-size: 32px;
+  font-weight: bold;
+  color: #667eea;
+  display: block;
+}
+
+.stat-trend {
+  font-size: 12px;
+  color: #28a745;
+  font-weight: 500;
+}
+
+/* Activity Sections */
+.recent-activity,
+.distributions {
+  margin-bottom: 40px;
+}
+
+.recent-activity h2,
+.distributions h2 {
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.activity-grid,
+.distribution-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.activity-card,
+.distribution-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.activity-card h3,
+.distribution-card h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+}
+
+.activity-list,
+.distribution-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.activity-item,
+.distribution-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.activity-item:last-child,
+.distribution-item:last-child {
+  border-bottom: none;
+}
+
+.patient-name,
+.record-info,
+.gender,
+.role {
+  font-weight: 500;
+}
+
+.activity-date {
+  font-size: 12px;
+  color: #666;
+}
+
+.count {
+  background: #667eea;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* Citas del Día */
+.today-appointments {
+  margin-bottom: 40px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.section-header h2 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 22px;
+}
+
+.view-all-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.view-all-btn:hover {
+  background: #2980b9;
+  transform: translateY(-1px);
+}
+
+.appointments-today-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.appointment-today-item {
+  display: grid;
+  grid-template-columns: 80px 1fr 200px 100px;
+  gap: 15px;
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+  cursor: pointer;
+  transition: all 0.3s;
+  align-items: center;
+}
+
+.appointment-today-item:hover {
+  background: #e9ecef;
+  transform: translateX(5px);
+}
+
+.appointment-time {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.appointment-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.appointment-patient {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 15px;
+}
+
+.appointment-type {
+  color: #7f8c8d;
+  font-size: 13px;
+}
+
+.appointment-doctor {
+  color: #7f8c8d;
+  font-size: 13px;
+}
+
+.appointment-status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.appointment-status.status-pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.appointment-status.status-confirmed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.appointment-status.status-completed {
+  background: #d1ecf1;
+  color: #0c5460;
+}
+
+.appointment-status.status-cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* Responsive para citas del día */
+@media (max-width: 768px) {
+  .appointment-today-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .appointment-time {
+    text-align: left;
+  }
+
+  .appointment-doctor {
+    display: none;
+  }
+}
